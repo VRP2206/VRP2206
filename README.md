@@ -1,84 +1,87 @@
-<div align="center">
+<p>
+<a href="https://www.vrp.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" width="100%" alt="Hi, I'm Rahul Vedant Pemsing. Computer Science, Monash University Malaysia.">
+  </picture>
+</a>
+</p>
 
-# Hi, I'm Rahul
+<p align="center">
+  <a href="https://www.vrp.dev/"><b>Portfolio</b></a> ·
+  <a href="https://blog.vrp.dev/"><b>Blog</b></a> ·
+  <a href="https://www.linkedin.com/in/vrp22"><b>LinkedIn</b></a> ·
+  <a href="mailto:rahulpemsing@gmail.com"><b>Email</b></a> ·
+  <a href="https://github.com/sponsors/VRP2206"><b>Sponsor</b></a> ·
+  <a href="https://info.vrp.dev/"><b>All links</b></a>
+</p>
 
-B.Sc. Computer Science @ Monash University Malaysia · Subang Jaya, Malaysia
+I build interactive software (pathfinding visualisers, game systems, hackathon platforms) and run most of it on a homelab I look after myself: an old Lenovo Legion Y540 gaming laptop running Arch Linux.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vrp.dev-b2622d?style=flat-square&labelColor=201e1d)](https://www.vrp.dev/)
-[![Blog](https://img.shields.io/badge/Blog-blog.vrp.dev-b2622d?style=flat-square&labelColor=201e1d)](https://blog.vrp.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fvrp22-b2622d?style=flat-square&labelColor=201e1d)](https://www.linkedin.com/in/vrp22)
-[![Email](https://img.shields.io/badge/Email-get%20in%20touch-b2622d?style=flat-square&labelColor=201e1d)](mailto:rahulpemsing@gmail.com)
-[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-b2622d?style=flat-square&labelColor=201e1d)](https://github.com/sponsors/VRP2206)
-[![All links](https://img.shields.io/badge/All%20links-info.vrp.dev-b2622d?style=flat-square&labelColor=201e1d)](https://info.vrp.dev/)
+I'm on the Algorithms & Software track, graduating in July 2028, and **open to internships, collaborations and interesting projects**.
 
-</div>
-
-I'm Rahul Vedant Pemsing, on the Algorithms & Software track and graduating in July 2028. I build interactive software (pathfinding visualisers, game systems, hackathon platforms) and care about the structure underneath as much as the surface. Most of it runs on a homelab I look after myself, and I write it all up on [my blog](https://blog.vrp.dev/).
-
-- **Learning:** Linux, cloud and self-hosting, and public speaking
-- **Open to:** internships, collaborations and interesting projects
-- **Ask me about:** A\* vs Dijkstra, getting a hackathon project onto AWS before the deadline, or building with AI coding tools
-- **Fun fact:** the server behind most of my live demos is an old Lenovo Legion Y540 gaming laptop running Arch Linux
-- **Off the clock:** RPG & JRPGs (Final Fantasy, Persona, NieR, Trails in the Sky, Expedition 33)
-
-## Things I've built
-
-### Hackathons and side projects
+## Featured projects
 
 **[ShipDoc](https://shipdoc.org)** · Averis × Monash Hackathon 2026<br>
-Reads a shipping-documentation inbox, sorts every email and checks each draft Bill of Lading against its Shipping Instruction, handing anything it can't decide to a person with the reason. Getting it onto AWS was my job, and when the hackathon's AWS account expired I moved it to my homelab.<br>
+Checks draft Bills of Lading against their Shipping Instructions straight from an inbox, and hands anything it can't decide to a person with the reason. I got it onto AWS, then moved it to my homelab when the hackathon's account expired.<br>
 `Python` `AWS Lambda` `DynamoDB` `Docker` · [code](https://github.com/VRP2206/Averis_hackathon_2026) · [docs](https://docs.shipdoc.org) · [write-up](https://blog.vrp.dev/posts/shipdoc-aws/)
 
-**Anxin (安心)** · MUBA Blockchain Hackathon 2026 · team lead<br>
-Paste a message or a link, or upload a screenshot, and get a scam and misinformation report in English and Simplified Chinese, with every AI judgement made on Gonka's decentralised inference network. It made the top 21 of its track.<br>
+**[Anxin (安心)](https://anxin-protect.com)** · MUBA Blockchain Hackathon 2026 · team lead · top 21 of its track<br>
+Paste a message, link or screenshot and get a scam and misinformation report in English and Simplified Chinese, with every AI judgement made on Gonka's decentralised inference network.<br>
 `Python` `Docker` `Tesseract OCR` · [code](https://github.com/VRP2206/MUBA_Hackathon_2026) · [write-up](https://blog.vrp.dev/posts/anxin-muba-hackathon/)
 
-**[Cadence](https://cadence-blond-two.vercel.app/)** · Shortcut Asia Internship Challenge<br>
-A renewal tracker for road tax, licences, passports, insurance and subscriptions that explains *when* and *why* something needs attention instead of sending a wall of alerts.<br>
-`TypeScript` `React` `Vite` `Vitest` · [code](https://github.com/VRP2206/cadence)
-
-**ExamX** · built for my FIT2014 exam<br>
-Turns past papers into new practice papers with worked solutions and marks your attempts, on a local model or your own Claude or Gemini key. Paused for now so I can actually study.<br>
-`Python` `PyMuPDF` `Ollama` `Docker` · [code](https://github.com/VRP2206/Exam_X) · [write-up](https://blog.vrp.dev/posts/examx-part-1/)
-
-### From my coursework
+**[safeclone](https://github.com/VRP2206/safeclone)** · personal project<br>
+Clones an untrusted git repo inside a throwaway Docker container, records what it does on the network and on disk, and gives a pass, warn or fail verdict before anything reaches your machine.<br>
+`Python` `Docker` `MCP` · [code](https://github.com/VRP2206/safeclone) · [PyPI](https://pypi.org/project/safeclone/)
 
 **[Pathfinding Visualizer](https://pathfinding.vrp.dev)** · FIT1045 HD project<br>
-Compare A\*, Dijkstra and RRT on the same grid: set the obstacle density, place a start and a goal, watch each algorithm explore, then compare runtime, nodes expanded and path length side by side.<br>
+Runs A\*, Dijkstra and RRT on the same grid, then compares runtime, nodes expanded and path length side by side. The banner above is a small A\* run too.<br>
 `Python` `Streamlit` `Plotly` `NumPy` · [code](https://github.com/VRP2206/Pathfinding_Visualizer) · [revisited](https://blog.vrp.dev/posts/pathfinding-revisited/)
 
-**[Roguelike Adventure](https://roguelike.vrp.dev)** · FIT1045<br>
-A data-driven dungeon crawler where classes, allies, perks, shops, room types and boss behaviour live in JSON, so a new enemy is an edit to a file rather than a new branch in a function.<br>
-`Python` `Streamlit` `JSON` · [code](https://github.com/VRP2206/Roguelike_Game)
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-**[FairSight](https://prototype.fairsight.org)** · FIT1055 group project<br>
-A platform that audits AI hiring systems for bias and explains every decision. I built the Streamlit prototype, then [reran it months later](https://blog.vrp.dev/posts/fairsight-revisited/) and found the bias in my bias detector was twice what I'd claimed.<br>
-`Python` `Streamlit` · [code](https://github.com/VRP2206/fairsight_prototype) · [project site](https://fairsight.org)
+| Project | What it is | Links |
+|---|---|---|
+| **Gatecrash** | A daily circuit puzzle played inside Reddit, built for Reddit's Game of the Day hackathon | [play](https://www.reddit.com/r/VRP_Playground/) · [code](https://github.com/VRP2206/gatecrash) |
+| **Cadence** | A renewal tracker that explains *when* and *why* something needs attention, for the Shortcut Asia Internship Challenge | [live](https://cadence-blond-two.vercel.app/) · [code](https://github.com/VRP2206/cadence) |
+| **ExamX** | Turns past papers into new practice papers with worked solutions, and marks your attempts | [code](https://github.com/VRP2206/Exam_X) · [write-up](https://blog.vrp.dev/posts/examx-part-1/) |
+| **FairSight** | Audits AI hiring systems for bias. I built the prototype, then [reran it](https://blog.vrp.dev/posts/fairsight-revisited/) and found the bias in my bias detector was twice what I'd claimed | [live](https://prototype.fairsight.org) · [code](https://github.com/VRP2206/fairsight_prototype) · [site](https://fairsight.org) |
+| **Roguelike Adventure** | A dungeon crawler whose classes, perks, rooms and bosses live in JSON, so a new enemy is a file edit | [play](https://roguelike.vrp.dev) · [code](https://github.com/VRP2206/Roguelike_Game) |
+| **Ed Discussion exporter** | Saves a course's threads and lessons as JSON and Markdown | [code](https://github.com/VRP2206/ed_data_scraper) |
 
-Smaller tools live in [my repositories](https://github.com/VRP2206?tab=repositories), like an Ed Discussion exporter that saves a course's threads and lessons as JSON and Markdown.
+</details>
 
-## Leading, mentoring, representing
+## Leading and mentoring
 
-- **Incoming President**, AWS Student Builder Group · Monash University Malaysia · from 2027
-- **Team Leader**, MUBA Blockchain Hackathon · Sep 2026: coordinated Team Tenners and worked on Anxin's backend and API integration
-- **Student Team Lead**, NANKA Consulting Project · Monash–Warwick Alliance · Jul 2026: led a seven-person international team on market-entry research and strategy for a Malaysian plant-based food startup
+- **Incoming President**, AWS Student Builder Group, Monash University Malaysia · from 2027
+- **Student Team Lead**, NANKA Consulting Project, Monash–Warwick Alliance · Jul 2026: led a seven-person international team on market-entry strategy for a Malaysian plant-based food startup
 - **Byte Buddy Mentor**, Monash School of IT · Mar and Aug 2026: helped twelve first-year IT students settle into university
+
+<details>
+<summary><b>More roles</b></summary>
+<br>
+
+- **Team Leader**, MUBA Blockchain Hackathon · Sep 2026: coordinated Team Tenners and worked on Anxin's backend and API integration
 - **Year 1 Representative**, Monash University Students Association · 2026: representing Computer Science students within the School of IT
 - **Team Leader**, Great Malaysia AI Hackathon · Sep 2025: led the team behind an AI healthcare platform that brings clinical notes, lab results and lifestyle data into one patient view
+
+</details>
 
 ## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,ts,react,aws,docker,arch,cloudflare,mongodb,git,github,gitlab&perline=15" alt="Python, C, C++, C#, Java, TypeScript, React, AWS, Docker, Arch Linux, Cloudflare, MongoDB, Git, GitHub, GitLab" />
+  <img src="./assets/toolbox.svg" alt="Python, C, C++, C#, Java, TypeScript, React, AWS, Docker, Arch Linux, Cloudflare, MongoDB, Git, GitHub, GitLab">
 </p>
 
 Plus Streamlit, Plotly, NumPy and Pandas for data apps, Oracle for databases, and Caddy, Cloudflare Tunnel and Tailscale on the homelab.
 
-## Writing
-
-Things I build, break and learn, at [blog.vrp.dev](https://blog.vrp.dev/). A few places to start:
+## From the blog
 
 - [How an old gaming laptop became my homelab](https://blog.vrp.dev/posts/homelab-origin/)
-- [Getting a homelab ready to run for three months without me](https://blog.vrp.dev/posts/homelab-hardening/)
+- [My server can't be switched on remotely, so I gave it an alarm clock](https://blog.vrp.dev/posts/homelab-alarm-clock/)
 - [Planning errands is the travelling salesman problem in disguise](https://blog.vrp.dev/posts/errand-route-planner/)
 - [My "LAN speed test" was actually an internet speed test](https://blog.vrp.dev/posts/lan-speed-test/)
+
+**Ask me about** A\* vs Dijkstra, getting a hackathon project onto AWS before the deadline, or RPGs and JRPGs (Final Fantasy, Persona, NieR, Trails in the Sky, Expedition 33).
