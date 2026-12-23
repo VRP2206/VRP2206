@@ -2,7 +2,7 @@
 <a href="https://www.vrp.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/meadow-dark.svg">
-    <img src="./assets/meadow-light.svg" width="100%" alt="Rahul Vedant Pemsing, above a meadow grown from the last year of GitHub contributions">
+    <img src="./assets/meadow-light.svg" width="100%" alt="VRP, above a meadow grown from the last year of GitHub contributions">
   </picture>
 </a>
 </p>
