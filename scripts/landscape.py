@@ -124,7 +124,7 @@ def draw(days, name):
     lush = [v / top for v in lush]
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t">'
-         f'<title id="t">Rahul Vedant Pemsing. A meadow grown from {total:,} GitHub contributions in the last year.</title>'
+         f'<title id="t">VRP. A meadow grown from {total:,} GitHub contributions in the last year.</title>'
          '<style>@media (prefers-reduced-motion:no-preference){'
          '.w{animation:w 5s ease-in-out infinite alternate}@keyframes w{from{transform:skewX(-2.5deg)}to{transform:skewX(3.5deg)}}'
          '.c{animation:c 90s linear infinite alternate}@keyframes c{to{transform:translateX(130px)}}'
@@ -240,7 +240,7 @@ def draw(days, name):
         if day.month != seen and day.day <= 7 and w < weeks - 1:
             o.append(text(day.strftime("%b"), (w + .5) * col, 632, 18, t["soil_text"], anchor="middle"))
         seen = day.month
-    o.append(text("Rahul Vedant", 48, 112, 88, t["ink"], "display") + text("Pemsing", 48, 200, 88, t["ink"], "display"))
+    o.append(text("VRP", 46, 192, 190, t["ink"], "display"))
     o.append(text(f"{total:,} contributions grew this meadow", 52, 250, 28, t["sub"]))
     o.append("</g></svg>\n")
     return "\n".join(o)
