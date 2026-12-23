@@ -1,0 +1,24 @@
+name: Grow the meadow
+
+on:
+  schedule:
+    - cron: "17 16 * * *" # 00:17 in Malaysia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/landscape.py
+      - name: Commit if the meadow changed
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: Grow the meadow" -- assets/meadow-light.svg assets/meadow-dark.svg
+          git push
